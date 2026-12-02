@@ -2,6 +2,10 @@
 
 # 📊 Power BI Analytics Portfolio
 
+<p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&labelColor=2b2b2b&logo=powerbi&logoColor=black" alt="Power BI">
+<img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&labelColor=2b2b2b&logo=powerbi&logoColor=black" alt="DAX">
+<img src="https://img.shields.io/badge/Data%20Visualization-0b7285?style=flat-square&labelColor=2b2b2b" alt="Data Visualization"></p>
+
 A professional GitHub repository showcasing end-to-end Power BI projects focused on data analysis, visualization, and business insights.  
 This repository is designed as a **portfolio** for recruiters, collaborators, and learners.
 
